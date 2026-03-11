@@ -1,0 +1,14 @@
+@import "tailwindcss";
+body{
+@apply bg-gray-900
+}
+#testimony{
+animation: swing 10s ease-in-out infinite;
+}
+@keyframes swing{
+0%{transform: translateX(0);} /* stay at initial position */
+25%{transform: translateX(-40px);} /* move left */
+50%{transform: translateX(0);} /* move back to center */
+75%{transform: translateX(40px);} /* move right */
+100%{transform: translateX(0);} /* move center */
+}
