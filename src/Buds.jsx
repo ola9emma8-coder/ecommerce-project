@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import EarBuds from "./assets/EarBuds.png";
+import EarBuds from "./assets/Earbuds.png";
 
 function Buds() {
   useEffect(() => {
