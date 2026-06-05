@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import Earbuds from "./assets/EarBuds.png";
+import Earbuds from "./assets/Earbuds.png";
 import watch from "./assets/watch.jpeg";
 import tecno from "./assets/tecno.jpeg";
 import JBL from "./assets/JBL.jpeg";
